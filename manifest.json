@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "configVersion": 2,
-  "updatedAt": "2026-11-27T15:16:01+0800",
+  "configVersion": 3,
+  "updatedAt": "2026-11-27T15:19:29+0800",
   "_说明": "改完这个文件提交，用户下次启动生效。configVersion 必须≥上次的值才会被采用。",
   "config": {
     "switch": {
       "playerSocialRail": false,
-      "playerDanmuUi": true
+      "playerDanmuUi": false
     },
     "param": {
       "feedPageSize": 12,
