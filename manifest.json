@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "configVersion": 1,
+  "updatedAt": "2026-11-27T15:00:00+08:00",
+
+  "_说明": "改完这个文件提交，用户下次启动生效。configVersion 必须≥上次的值才会被采用。",
+
+  "config": {
+    "switch": {
+      "playerSocialRail": false,
+      "playerDanmuUi": false
+    },
+    "param": {
+      "feedPageSize": 12,
+      "theaterRows": 4,
+      "concurrency": 4,
+      "playTimeoutMs": 8000
+    },
+    "api": {
+      "hyBase": "",
+      "hgApi": "video_model"
+    },
+    "kill": {
+      "minVersionCode": 0,
+      "disable": []
+    }
+  },
+
+  "app": {
+    "versionCode": 0,
+    "versionName": "",
+    "url": "",
+    "sha1": "",
+    "size": 0,
+    "notes": "",
+    "force": false,
+    "forceReason": ""
+  }
+}
